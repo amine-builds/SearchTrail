@@ -24,7 +24,7 @@ Tap the floating arrow to return directly to the page that led here. Tap the sep
 
 ## Install or update
 
-1. Download the unsigned IPA from a successful [GitHub Actions build](https://github.com/aminmigo88/SearchTrail/actions). Extract the artifact ZIP if downloading from GitHub.
+1. Download the unsigned IPA from a successful [GitHub Actions build](https://github.com/amine-builds/SearchTrail/actions). Extract the artifact ZIP if downloading from GitHub.
 2. Import the IPA into Feather. Sign with your working certificate/profile and **retain embedded app extensions**. Both the host and `.appex` need suitable signing/provisioning.
 3. To preserve data, install over the old version using the same signing identity and bundle identifiers; do not uninstall first. Signer behavior can affect data retention. Export valuable history before upgrading. Version 0.3 can restore SearchTrail JSON backups.
 4. Open SearchTrail once; enable it and website access in **Settings → Apps → Safari → Extensions**. Keep Private Browsing access off.
