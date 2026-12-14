@@ -16,7 +16,7 @@ This is not a real iPhone Safari integration test. Device acceptance checks rema
 
 ## Verified package
 
-- Native iPhone build and WebKit UI checks succeeded in [run 44578659983](https://github.com/aminmigo88/SearchTrail/actions/runs/44578659983), commit `6c5062fa48c353dbf4dfaaeae8b88b8c98985ac9`.
+- Native iPhone build and WebKit UI checks succeeded in [run 44578659983](https://github.com/amine-builds/SearchTrail/actions/runs/44578659983), commit `6c5062fa48c353dbf4dfaaeae8b88b8c98985ac9`.
 - Latest production source `d8e0a8114b648ff8e31f3ca08703f956b64db03b` passed all 45 logic tests and WebKit checks in run 44578971308. Its Mac job remained queued at packaging time.
 - The delivered unsigned IPA reuses the successful native build and replaces only `background.js` with the tested latest version. No compiled native code, native metadata or signing files were changed.
 - ZIP integrity, both Mach-O executables and executable bits verified. Both bundle versions are 0.3.0, build 8. Both stable bundle identifiers are retained.
